@@ -1,0 +1,8 @@
+.video_type_favorite {
+  padding-bottom: 100px;
+}
+
+/* в конце страницы видео не должны заходить на следующую секцию */
+.video_type_favorite .video__iframes {
+  margin-bottom: 0;
+}

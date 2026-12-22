@@ -1,0 +1,43 @@
+.form__input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px 16px;
+  border: 2px solid transparent;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: 18px;
+  line-height: 25px;
+  color: #000000;
+  background-color: #ffffff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form__input::-webkit-input-placeholder {
+  color: #9b9b9b;
+}
+
+.form__input::-moz-placeholder {
+  color: #9b9b9b;
+}
+
+.form__input::placeholder {
+  color: #9b9b9b;
+}
+
+.form__input:hover {
+  border-color: #d5d5d5;
+}
+
+.form__input:focus {
+  outline: 0;
+  border-color: #2f80ed;
+  box-shadow: 0 0 0 4px rgba(47, 128, 237, 0.2);
+}
+
+/* ошибку показываем только после того, как пользователь начал вводить текст */
+.form__input:invalid:not(:-moz-placeholder) {
+  border-color: #eb5757;
+}
+.form__input:invalid:not(:placeholder-shown) {
+  border-color: #eb5757;
+}

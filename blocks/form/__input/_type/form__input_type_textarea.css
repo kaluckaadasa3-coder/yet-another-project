@@ -1,0 +1,4 @@
+.form__input_type_textarea {
+  min-height: 160px;
+  resize: vertical;
+}

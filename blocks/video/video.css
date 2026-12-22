@@ -1,0 +1,5 @@
+.video {
+  /* flow-root не даёт отрицательному отступу iframes схлопнуться с внешним отступом секции */
+  display: flow-root;
+  padding-top: 100px;
+}

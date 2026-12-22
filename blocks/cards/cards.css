@@ -1,0 +1,11 @@
+.cards {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 240px);
+  -moz-column-gap: 100px;
+       column-gap: 100px;
+  row-gap: 60px;
+  width: 920px;
+  margin: 60px auto 0;
+}

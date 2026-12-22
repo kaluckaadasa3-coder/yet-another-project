@@ -1,0 +1,8 @@
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  box-sizing: border-box;
+  width: 700px;
+  margin: 60px auto 0;
+}
